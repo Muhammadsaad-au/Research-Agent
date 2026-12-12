@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+sentence-transformers
+arxiv
+pymupdf
+streamlit
+python-dotenv
+requests
+google-generativeai
